@@ -1,3 +1,8 @@
+/**
+ *  @author      Jeremy Simon Thornton
+ *  @copyright   2026 Jeremy Simon Thornton
+ */
+#pragma disable_message(200)    // locals are assigned inside __asm blocks, which the compiler doesn't see
 #include "test_env.h"
 
 #include <stdio.h>

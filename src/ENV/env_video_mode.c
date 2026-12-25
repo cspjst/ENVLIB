@@ -1,3 +1,7 @@
+/**
+ *  @author      Jeremy Simon Thornton
+ *  @copyright   2026 Jeremy Simon Thornton
+ */
 #include "env_video_mode.h"
 
 #include "../include/BIOS/bios_video_services.h"

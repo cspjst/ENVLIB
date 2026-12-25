@@ -1,5 +1,9 @@
-#ifndef TEST_ENV
-#define TEST_ENV
+/**
+ *  @author      Jeremy Simon Thornton
+ *  @copyright   2026 Jeremy Simon Thornton
+ */
+#ifndef TEST_ENV_H
+#define TEST_ENV_H
 
 void test_env_video_mode();
 void test_env_detect_crtc();

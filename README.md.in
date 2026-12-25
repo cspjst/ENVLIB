@@ -1,11 +1,11 @@
 ```
-███████╗███╗   ██╗██╗   ██╗██╗     ██╗██████╗ 
+███████╗███╗   ██╗██╗   ██╗██╗     ██╗██████╗
 ██╔════╝████╗  ██║██║   ██║██║     ██║██╔══██╗
 █████╗  ██╔██╗ ██║██║   ██║██║     ██║██████╔╝
 ██╔══╝  ██║╚██╗██║╚██╗ ██╔╝██║     ██║██╔══██╗
 ███████╗██║ ╚████║ ╚████╔╝ ███████╗██║██████╔╝
-╚══════╝╚═╝  ╚═══╝  ╚═══╝  ╚══════╝╚═╝╚═════╝ 
-© Jeremy Simon Thornton 2024   v @PROJECT_VERSION@
+╚══════╝╚═╝  ╚═══╝  ╚═══╝  ╚══════╝╚═╝╚═════╝
+ © Jeremy Simon Thornton 2024 v @PROJECT_VERSION@
 ```
 # ENVLIB
 C99/8086 library for detecting the PC environment: display adapters (MDA, HGA, CGA, EGA, VGA), video modes and emulators.

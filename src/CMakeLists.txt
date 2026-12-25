@@ -53,7 +53,7 @@ configure_file(
 )
 
 # Build mode selection
-set(MAKE_LIB ON)
+option(MAKE_LIB "Build ENV.lib, and link TEST.exe against it" ON)  # or cmake -D MAKE_LIB=ON/OFF
 
 if(MAKE_LIB)
     # ENV.LIB from library code; TEST.exe gets ENV code only via the lib

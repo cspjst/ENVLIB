@@ -4,6 +4,7 @@
 */
 #include "env_detect_crtc.h"
 
+#pragma disable_message(107)    // the result is left in AX/AL by the __asm block
 int env_detect_crtc(env_crtc_port_t port_number) {
     __asm {
         .8086
@@ -33,3 +34,4 @@ WAIT:   loop    WAIT                ; wait for 6845 to respond
 EXIT:   popf
     }
 }
+#pragma enable_message(107)

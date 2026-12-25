@@ -16,7 +16,7 @@ env_video_adapter_t env_hga_detect_adapter() {
                 push    bp
                 pushf
 
-                mov     dx, HGA_CRTC_STATUS_PORT            ; DX: = 3BAh(MDA/Hercules status port)
+                mov     dx, ENV_HGA_CRTC_STATUS_PORT            ; DX: = 3BAh(MDA/Hercules status port)
                 in      al, dx                              ; read status port
                 and     al, 80h                             ; mask off only bit 7
                 mov     ah, al                              ; copy al into ah = bit 7 (vertical sync on HGC)

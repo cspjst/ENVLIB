@@ -1,3 +1,7 @@
+/**
+ *  @author      Jeremy Simon Thornton
+ *  @copyright   2026 Jeremy Simon Thornton
+ */
 #include "env_cga_detect_adapter.h"
 
 #include "env_graphics_constants.h"
