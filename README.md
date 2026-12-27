@@ -5,7 +5,7 @@
 ██╔══╝  ██║╚██╗██║╚██╗ ██╔╝██║     ██║██╔══██╗
 ███████╗██║ ╚████║ ╚████╔╝ ███████╗██║██████╔╝
 ╚══════╝╚═╝  ╚═══╝  ╚═══╝  ╚══════╝╚═╝╚═════╝
- © Jeremy Simon Thornton 2024 v 0.0.2
+ © Jeremy Simon Thornton 2024 v 0.0.3
 ```
 # ENVLIB
 C99/8086 library for detecting the PC environment: display adapters (MDA, HGA, CGA, EGA, VGA), video modes and emulators.
@@ -23,4 +23,4 @@ Vendored, so this repo builds on its own: headers in `src/include/<LIB>/`, libra
 
 | Library | Vendored as | Version | Minimum |
 |---|---|---|---|
-| [BIOSLIB](https://github.com/cspjst/BIOSLIB) | `BIOS` | 0.9.1 | 0.9 (`ENV_MIN_BIOS_VERSION`) |
+| [BIOSLIB](https://github.com/cspjst/BIOSLIB) | `BIOS` | 0.9.2 | 0.9.0 (`ENV_MIN_BIOS_VERSION`) |
